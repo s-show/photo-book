@@ -52,17 +52,17 @@ importers:
         specifier: ^3.10.2
         version: 3.10.2
       sass:
-        specifier: ^1.107.1
-        version: 1.107.1
+        specifier: ^1.109.0
+        version: 1.109.0
       vite:
         specifier: ^8.3.7
-        version: 8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1)
+        version: 8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0)
       vite-plugin-singlefile:
         specifier: ^2.3.4
-        version: 2.3.4(rollup@4.59.0)(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1))
+        version: 2.3.4(rollup@4.59.0)(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0))
       vitest:
         specifier: ^5.1.0
-        version: 5.1.0(@types/node@26.6.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1))
+        version: 5.1.0(@types/node@26.6.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0))
 
 packages:
 
@@ -1010,6 +1010,11 @@ packages:
     engines: {node: '>=20.19.0'}
     hasBin: true
 
+  sass@1.109.0:
+    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
+    engines: {node: '>=20.19.0'}
+    hasBin: true
+
   saxes@5.0.1:
     resolution: {integrity: sha512-5LBh1Tls8c9xgGjw3QrMwETmTMVk0oFgvrFSvWx62llR2hcEInrKNZ2GZCCuuy2lvWrdl5jhbpeqc5hRYKFOcw==}
     engines: {node: '>=10'}
@@ -1465,14 +1470,14 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@vitest/mocker@5.1.0(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1))':
+  '@vitest/mocker@5.1.0(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.0
       estree-walker: 3.0.3
       magic-string: 1.4.3
     optionalDependencies:
-      vite: 8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1)
+      vite: 8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0)
 
   '@vitest/spy@5.1.0': {}
 
@@ -2000,6 +2005,15 @@ snapshots:
       source-map-js: 1.2.2
     optionalDependencies:
       '@parcel/watcher': 2.5.6
+    optional: true
+
+  sass@1.109.0:
+    dependencies:
+      chokidar: 5.0.0
+      immutable: 5.1.9
+      source-map-js: 1.2.2
+    optionalDependencies:
+      '@parcel/watcher': 2.5.6
 
   saxes@5.0.1:
     dependencies:
@@ -2073,14 +2087,14 @@ snapshots:
 
   varint@6.0.0: {}
 
-  vite-plugin-singlefile@2.3.4(rollup@4.59.0)(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1)):
+  vite-plugin-singlefile@2.3.4(rollup@4.59.0)(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0)):
     dependencies:
       picomatch: 4.0.7
-      vite: 8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1)
+      vite: 8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0)
     optionalDependencies:
       rollup: 4.59.0
 
-  vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1):
+  vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2091,13 +2105,13 @@ snapshots:
       '@types/node': 26.6.5
       fsevents: 2.3.3
       jiti: 2.4.2
-      sass: 1.107.1
+      sass: 1.109.0
       sass-embedded: 1.107.1
 
-  vitest@5.1.0(@types/node@26.6.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1)):
+  vitest@5.1.0(@types/node@26.6.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.0(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1))
+      '@vitest/mocker': 5.1.0(vite@8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -2108,7 +2122,7 @@ snapshots:
       tinybench: 6.2.2
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.107.1)
+      vite: 8.3.7(@types/node@26.6.5)(jiti@2.4.2)(sass-embedded@1.107.1)(sass@1.109.0)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.5
