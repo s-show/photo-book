@@ -19,6 +19,6 @@
   "dependencies": {
     "docx": "^9.15.2",
     "exceljs": "^4.4.0",
-    "sass-embedded": "^1.107.1"
+    "sass-embedded": "^1.109.0"
   }
 }
